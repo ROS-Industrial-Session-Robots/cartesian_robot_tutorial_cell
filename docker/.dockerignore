@@ -1,0 +1,34 @@
+# Ignore build artifacts
+**/build/
+**/install/
+**/log/
+**/docker
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore editor and OS metadata
+*.swp
+*.swo
+*.bak
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Other potential artifacts
+*.old
+*.orig
+*.out
+*.log
+*.obj
+
+# Docker-related
+*.tar

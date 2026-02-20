@@ -1,0 +1,36 @@
+{
+    "name": "ROS 2 Jazzy Cartesian Robot Dev",
+    "dockerComposeFile": [
+        "../docker/compose.ros2_cartesian_robot_tutorial_jazzy.yaml"
+    ],
+    "service": "ros2_cartesian_robot_tutorial_jazzy",
+    "workspaceFolder": "/home/ros/ros2_ws",
+    "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+    },
+    "postCreateCommand": "source /opt/ros/jazzy/setup.bash && colcon build --event-handlers console_direct+",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-iot.vscode-ros",
+                "ms-vscode.cpptools",
+                "ms-vscode.cmake-tools",
+                "twxs.cmake",
+                "ms-python.python"
+            ]
+        }
+    },
+    "mounts": [
+        "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind",
+        "source=${localEnv:XAUTHORITY},target=/home/ros/.Xauthority,type=bind"
+    ],
+    "remoteEnv": {
+        "DISPLAY": "${localEnv:DISPLAY}"
+    },
+    "runArgs": [
+        "--network=host",
+        "--ipc=host",
+        "--device=/dev/dri",
+        "--group-add=video"
+    ]
+}

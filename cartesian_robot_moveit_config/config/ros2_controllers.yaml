@@ -1,0 +1,24 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 1000  # Hz
+
+    cartesian_robot_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+      ros__parameters:
+        publish_rate: 50  # Hz - Adjust as needed for your system
+
+cartesian_robot_controller:
+  ros__parameters:
+    joints:
+      - prismatic_joint_1
+      - prismatic_joint_2
+      - prismatic_joint_3
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_nonzero_velocity_at_trajectory_end: true
