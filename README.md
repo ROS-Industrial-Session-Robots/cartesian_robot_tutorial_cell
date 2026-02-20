@@ -18,7 +18,7 @@ In this tutorial, you’ll create a robot with a **prismatic joint**, where the 
 - Visualize and test **MoveIt** path planning
 - Simulate the Cartesian robot in **Gazebo** and control it with MoveIt
 
-*Keywords: URDF, Xacro, ros2_control, Moveit2, Gazebo Harmonic.*
+_Keywords: URDF, Xacro, ros2_control, Moveit2, Gazebo Harmonic._
 
 ## Installation
 
@@ -72,7 +72,7 @@ The tutorials to implement these packages can be found inside each packages.
 
 ### 📦 cartesian_robot_description
 
-[URDF-XACRO tutorial](https://gitlab.cc-asp.fraunhofer.de/ipa326/ros_training_workspaces/cartesian_robot_tutorial/-/blob/main/cartesian_robot_description/cartesian_robot_description_tutorial.README.md?ref_type=heads)
+[URDF-Xacro tutorial](https://github.com/ipa-may/cartesian_robot_tutorial/blob/main/cartesian_robot_description/cartesian_robot_description_tutorial.README.md)
 
 To View the created robot launch:
 
@@ -82,7 +82,7 @@ ros2 launch cartesian_robot_description cartesian_robot_view.launch.py
 
 ### 📦 cartesian_robot_moveit_config
 
-[Moveit setup tutorial](https://gitlab.cc-asp.fraunhofer.de/ipa326/ros_training_workspaces/cartesian_robot_tutorial/-/blob/main/cartesian_robot_moveit_config/cartesian_robot_moveit_README.md?ref_type=heads)
+[Moveit setup tutorial](https://github.com/ipa-may/cartesian_robot_tutorial/blob/main/cartesian_robot_moveit_config/cartesian_robot_moveit_README.md)
 
 To understand the motion planning launch:
 
@@ -92,7 +92,7 @@ ros2 launch cartesian_robot_moveit_config demo.launch.py
 
 ### 📦 cartesian_robot_simulation_gz
 
-[Gazebo-ROS2 control setup tutorial](https://gitlab.cc-asp.fraunhofer.de/ipa326/ros_training_workspaces/cartesian_robot_tutorial/-/tree/main/cartesian_robot_simulation_gz?ref_type=heads)
+[Gazebo-ROS2 control setup tutorial](https://github.com/ipa-may/cartesian_robot_tutorial/blob/main/cartesian_robot_simulation_gz/cartesian_robot_simulation_README.md)
 
 To visualise the cartesian_robot with Gazebo sim and MoveIt launch:
 
@@ -110,3 +110,8 @@ pre-commit install
 ```
 
 The check are automatically executed before each commit. This helps you to always commit well formatted code. To run all the checks manually use pre-commit run -a command. For the other options check pre-commit --help.
+
+# Contributors
+
+Aswathy Ramachandran Menon, Fraunhofer IPA \
+Yasmine Makkaoui, Fraunhofer IPA

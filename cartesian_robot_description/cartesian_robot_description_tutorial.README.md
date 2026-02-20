@@ -106,7 +106,7 @@ This node provides sliders to simulate joint positions interactively.
         name='joint_state_publisher_gui',
         output='screen'
     )
- ```
+```
 
 ### Step 6: Launch the robot state publisher
 
@@ -149,7 +149,7 @@ Finally, all defined nodes and actions are put together as part of the launch de
     ])
 ```
 
-The complete launch file can be found here: [cartesian_robot_view.launch.py](https://gitlab.cc-asp.fraunhofer.de/ipa326/ros_training_workspaces/cartesian_robot_tutorial/-/tree/main/cartesian_robot_description/launch?ref_type=heads).
+The complete launch file can be found here: [cartesian_robot_view.launch.py](https://github.com/ipa-may/cartesian_robot_tutorial/blob/main/cartesian_robot_description/launch/cartesian_robot_view.launch.py).
 
 ## 4. Build the package
 
@@ -274,7 +274,7 @@ Rviz visualisation after the link1 will look like:
 
 Repeat this structure for define other links ,adjusting visual geometry and colors to match their function. After each link, it can be visualised in Rviz for better understanding.
 
-The complete URDF with all links defined can be viewed in [Cartesian_urdf.xacro](https://gitlab.cc-asp.fraunhofer.de/ipa326/ros_training_workspaces/cartesian_robot_tutorial/-/tree/main/cartesian_robot_description/urdf?ref_type=heads).
+The complete URDF with all links defined can be viewed in [Cartesian_urdf.xacro](https://github.com/ipa-may/cartesian_robot_tutorial/blob/main/cartesian_robot_description/urdf/cartesian_urdf.xacro).
 
 ### Step 6: Add Joints
 
@@ -304,7 +304,7 @@ Prismatic Joint Example:
 
 This joint allows linear motion in the x-direction.
 
-Similarly other joints can be defined. Complete urdf can be found here [cartesian_urdf.xacro](https://gitlab.cc-asp.fraunhofer.de/ipa326/ros_training_workspaces/cartesian_robot_tutorial/-/tree/main/cartesian_robot_description/urdf?ref_type=heads).
+Similarly other joints can be defined. Complete urdf can be found here [cartesian_urdf.xacro](https://github.com/ipa-may/cartesian_robot_tutorial/blob/main/cartesian_robot_description/urdf/cartesian_urdf.xacro).
 
 ### Step 7: Close the Robot tag
 
@@ -314,7 +314,7 @@ Similarly other joints can be defined. Complete urdf can be found here [cartesia
 
 ## 6. Visualising the robot in rviz
 
-***Note: Before running any launch files, make sure you source your workspace***
+**_Note: Before running any launch files, make sure you source your workspace_**
 
 ```bash
 source ~/urdf_tutorials/install/setup.bash
