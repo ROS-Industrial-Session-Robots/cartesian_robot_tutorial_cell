@@ -27,7 +27,8 @@ services:
       - /dev/dri:/dev/dri
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix:rw
-      - ../../cartesian_robot_tutorial:/home/ros/ros2_ws/src/cartesian_robot_tutorial
+      # This repository, whatever the name of its folder (e.g. cartesian_robot_tutorial_cell)
+      - ..:/home/ros/ros2_ws/src/cartesian_robot_tutorial
     command: >
       bash -c "source /opt/ros/jazzy/setup.bash &&
         cd /home/ros/ros2_ws &&
